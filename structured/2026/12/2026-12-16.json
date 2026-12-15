@@ -1,0 +1,68 @@
+{
+  "id": "microsoft-ai-brief-2026-12-16",
+  "date": "2026-12-16",
+  "coverage_window": "2026-12-15〜2026-12-16 JST（12月9日の未収録情報を補足）",
+  "products": [
+    "Microsoft Copilot",
+    "Copilot Studio"
+  ],
+  "topics": [
+    "モデル選択",
+    "データ処理条件",
+    "従量課金",
+    "MCP",
+    "CLI",
+    "Memory"
+  ],
+  "source_count": 2,
+  "language": "ja",
+  "generated_at": "2026-12-16T08:08:35+09:00",
+  "developments": [
+    {
+      "product": "Microsoft Copilot",
+      "event": "Mistral Large 4とGrokの提供拡大",
+      "event_type": "段階展開・GA",
+      "summary": "Mistral Large 4はCoworkのFrontier参加者向けに展開開始。GrokはChat、Cowork、Word、Excel、PowerPoint、StudioでGAとして展開拡大。両者ともCopilot Creditsによる従量課金。Mistralは独立したデータ処理事業者、SpaceXSIはMicrosoftの再委託先。",
+      "enterprise_implication": "モデル選択は品質だけでなく契約上のデータ処理条件と費用で判断する必要がある。",
+      "use_cases": [
+        "営業文書の作成、見積明細の分析をモデル別に比較"
+      ],
+      "technical_implications": [
+        "Microsoft 365 admin centerで利用者・モデル・課金を制御する。日本での提供状況とデータ処理条件を確認する。"
+      ],
+      "sources": [
+        {
+          "title": "Available today: Mistral Large 4 and more Grok availability in Microsoft Copilot",
+          "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-mistral-large-4-and-more-grok-availability-in-microsoft-copilot/4582112",
+          "date": "2026-12-15"
+        }
+      ],
+      "confidence": "高",
+      "language": "ja"
+    },
+    {
+      "product": "Copilot Studio",
+      "event": "MCP apps・msagent CLI・Memory",
+      "event_type": "月次総括・Preview・GA",
+      "summary": "12月9日の11月分総括。MCP appsとmsagent CLIはPreview、Memoryとcustomer conversation harnessはGA。MCP appsは会話内に操作可能な画面を表示し、CLIは複数ターンのテスト・評価・配備を支援する。",
+      "enterprise_implication": "既存業務UIとエージェントの統合、Gitを用いた開発管理が進めやすくなる。",
+      "use_cases": [
+        "工事案件の進捗確認と承認画面を会話内に表示"
+      ],
+      "technical_implications": [
+        "MCPサーバーと業務APIの認可を分離し、更新処理に承認と冪等性を設ける。CLIのPreview制約を確認し、回帰テストをCI/CDに組み込む。Memoryの保持・削除と案件分離を検証する。"
+      ],
+      "sources": [
+        {
+          "title": "New and improved: MCP apps, msagent CLI, and other powerful agent capabilities in Microsoft Copilot Studio",
+          "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-mcp-apps-msagent-cli-and-other-powerful-agent-capabilities-in-microsoft-copilot-studio/",
+          "date": "2026-12-09"
+        }
+      ],
+      "confidence": "高",
+      "language": "ja"
+    }
+  ],
+  "provenance": "summaryは一次情報に基づく事実。enterprise_implication、use_cases、technical_implicationsは分析・提案。",
+  "limitations": "12月15日分の保存済みbriefと会話履歴で重複確認。日本のテナントへの展開完了、具体的な単価、Foundry IQ Serverlessの正式GA、破壊的API変更は未確認。12月9日の記事は新規発表ではなく未収録の補足。"
+}
