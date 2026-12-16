@@ -1,0 +1,42 @@
+{
+  "id": "microsoft-ai-brief-2026-12-17",
+  "date": "2026-12-17",
+  "coverage_window": "2026-12-16〜17 JST（12月14日の未収録情報を補足）",
+  "products": [
+    "Work IQ",
+    "GitHub Copilot"
+  ],
+  "topics": [
+    "MCP",
+    "要件管理",
+    "開発統制"
+  ],
+  "source_count": 1,
+  "language": "ja",
+  "generated_at": "2026-12-17T08:34:50+09:00",
+  "developments": [
+    {
+      "product": "Work IQ / GitHub Copilot",
+      "event": "業務要件を直接参照する開発デモ",
+      "event_type": "技術解説・デモ",
+      "summary": "Microsoftは12月14日、Work IQのリモートMCPと専用Skillを使い、Teamsで共有されたWord要件書、画面案、Excelテスト計画からReact/TypeScriptアプリを作成するデモを公開した。認証はEntra IDで、利用者権限、OAuth権限、テナントポリシーに依存する。",
+      "enterprise_implication": "分析：要件転記の負担を減らせる可能性があるが、閲覧権限とコードへの転記許可は別に管理すべきである。",
+      "use_cases": [
+        "提案：営業管理アプリの要件と受入テストをTeams・SharePointから取得し、実装計画を作成する。"
+      ],
+      "technical_implications": [
+        "提案：要件の版と出典を記録し、人間の承認後に実装する。機密情報のリポジトリ流出を防ぐ検査と回帰テストを設ける。"
+      ],
+      "sources": [
+        {
+          "title": "GitHub Copilot meets Microsoft IQ!",
+          "url": "https://devblogs.microsoft.com/microsoft365dev/github-copilot-meets-microsoft-iq/",
+          "date": "2026-12-14"
+        }
+      ],
+      "confidence": "高（公式記事の記述。独立検証なし）",
+      "language": "ja"
+    }
+  ],
+  "limitations": "12月16日分の保存済みbriefと会話履歴で重複確認。今回の検索では新規GA・料金改定・Foundry IQ Serverlessの正式提供開始を確認できず。日本のテナントでの動作、Purviewラベルの適用、費用は未検証。"
+}
