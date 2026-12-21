@@ -1,0 +1,64 @@
+{
+  "id": "microsoft-ai-brief-2026-12-22",
+  "date": "2026-12-22",
+  "coverage_window": "2026-12-21〜22 JST（12月14〜15日の未収録情報を補足）",
+  "products": [
+    "Foundry Local / ONNX Runtime",
+    "Microsoft Foundry"
+  ],
+  "topics": [
+    "供給網セキュリティ",
+    "API料金",
+    "モデルGA"
+  ],
+  "source_count": 2,
+  "language": "ja",
+  "generated_at": "2026-12-22T08:37:11+09:00",
+  "developments": [
+    {
+      "product": "Foundry Local / ONNX Runtime",
+      "event": "リポジトリ再公開とnightlyビルドの交換勧告",
+      "event_type": "security_update",
+      "summary": "12月14日付公式報告。4リポジトリは12月10日に再公開。公式リリースやmainへの不正変更の証拠はなく、無許可で公開された4つのnightly wheelは悪意ある内容が確認されなかったものの遮断された。",
+      "enterprise_implication": "分析：ローカル推論環境の依存関係と配布元の管理が重要。",
+      "use_cases": [
+        "ローカル推論PoCの依存関係監査"
+      ],
+      "technical_implications": [
+        "対象バージョン 1.33.0.dev20261116009、1.33.0.dev20261116010、1.33.0.dev20261117018、1.33.0.dev20261117024 を確認し、該当時は公式リリースへ交換。lockfile、キャッシュ、コンテナ、内部ミラーも確認。公式リリース利用者は対応不要。"
+      ],
+      "sources": [
+        {
+          "title": "Foundry Local and ONNX Runtime repository update",
+          "url": "https://devblogs.microsoft.com/foundry/foundry-local-repository-update/",
+          "date": "2026-12-14"
+        }
+      ],
+      "confidence": "高（公式報告、環境未検証）",
+      "language": "ja"
+    },
+    {
+      "product": "Microsoft Foundry",
+      "event": "GPT-6.3 AstraのAPI向けGAと料金",
+      "event_type": "ga",
+      "summary": "12月15日付公式発表。FoundryでGA。Global Standard短文脈は100万トークン当たり入力8ドル、出力40ドル、APAC Data Zone Standardは入力8.8ドル、出力44ドル。音声・動画理解とPersistent modeは今後提供予定。",
+      "enterprise_implication": "分析：Copilot内の従量課金とは別に独自アプリのAPI費用を試算できる。",
+      "use_cases": [
+        "工事原価分析や複雑なコード改修の比較評価"
+      ],
+      "technical_implications": [
+        "Entra認証を使うAPI統合を検証し、成功タスク当たり費用を測定する。未提供の音声・動画機能を前提に本番設計しない。"
+      ],
+      "sources": [
+        {
+          "title": "GPT-6.3 Astra is broadly available in Microsoft Foundry",
+          "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/gpt-6-3-astra-is-broadly-available-in-microsoft-foundry/4582566",
+          "date": "2026-12-15"
+        }
+      ],
+      "confidence": "高（公式発表、国内提供・実費未検証）",
+      "language": "ja"
+    }
+  ],
+  "limitations": "対象期間の重要な新規一次発表は確認できず、過去の未収録情報2件を採用。12月21日分と会話履歴で重複確認。GPT-Adaの報道は一次情報未確認のため採用せず。Foundry IQ ServerlessのGA、日本の提供状況、実機動作は未確認。"
+}
